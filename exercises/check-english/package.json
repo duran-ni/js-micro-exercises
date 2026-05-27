@@ -1,0 +1,22 @@
+{
+  "name": "check-english",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Este proyecto consiste en el desarrollo y despliegue de una solución algorítmica diseñada para exponer el potencial de JavaScript moderno (ES6+) y el testing automatizado en el ecosistema Frontend actual.",
+  "type": "module",
+  "main": "src/js/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "sass": "^1.100.0",
+    "vite": "^8.0.14",
+    "vitest": "^4.1.7"
+  }
+}

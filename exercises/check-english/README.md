@@ -41,3 +41,6 @@ El desarrollo del proyecto se dividió en dos fases:
 
 # 📅Planificación de Commits
 - `docs`: create project documentation and planning in readme
+- `feat`: create monorepo structure and move the readme file
+- `chore`: configure package json scripts and set ecma modules type
+- 
