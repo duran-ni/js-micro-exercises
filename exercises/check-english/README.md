@@ -38,6 +38,14 @@ El desarrollo del proyecto se dividió en dos fases:
 - `HTML5`: Para la estructuración semántica, accesible y ordenada del componente validador.
 - `Git & GitHub`: Como sistemas de control de versiones y almacenamiento del repositorio, aplicando un flujo de trabajo estricto basado en Feature Branches.
 
+# 🧮 Explicación del Algoritmo Prototipo
+
+Para cumplir con la detección de la palabra exacta "English", de manera insensible a mayúsculas/minúsculas y respetando el orden de sus letras, se diseñó e implementó un algoritmo basado en tres subprocesos secuenciales directos:
+
+1. **Control de Tipos**: El algoritmo recibe el parámetro y valida de forma inmediata que el dato sea una cadena de texto (`string`). Si recibe un tipo de dato erróneo (como un número, un objeto o un valor nulo), aborta la ejecución devolviendo `false` para evitar excepciones en el motor de JavaScript.
+2. **Normalización de Caracteres**: Para anular la diferencia entre mayúsculas y minúsculas (haciendo que valide igual tanto "english", "ENGLISH", como "eNgLiSh"), la cadena de texto de entrada se transforma por completo a letras minúsculas utilizando el método nativo `.toLowerCase()`.
+3. **Búsqueda Indexada de Patrón Secuencial**: Con el texto normalizado, se ejecuta el método primitivo `.includes('english')`. Este método analiza el arreglo de caracteres interno de la variable buscando el patrón exacto. Al buscar la palabra compacta como cadena única, se garantiza matemáticamente el orden estricto de las letras, descartando combinaciones desordenadas. El resultado directo de esta evaluación de tipo `Boolean` (`true` o `false`) es retornado como respuesta final del módulo lógico.
+
 
 # 📅Planificación de Commits
 - `docs`: create project documentation and planning in readme
@@ -45,4 +53,4 @@ El desarrollo del proyecto se dividió en dos fases:
 - `chore`: configure package json scripts and set ecma modules type
 - `feat`: build project structure and implement semantic html
 - `style`: implement modular sass architecture and styles
-- 
+- `feat`: link main scss bundle and fix style import paths for proper rendering"
