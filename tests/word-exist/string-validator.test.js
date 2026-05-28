@@ -1,5 +1,5 @@
 import { describe, test, expect } from 'vitest';
-import { checkEnglishWord } from '../src/js/modules/string-validator.js';
+import { checkEnglishWord } from '../../src/word-exist/js/string-validator.js';
 
 describe('String Validator - checkEnglishWord()', () => {
   test('should return true when the word English is present in lowercase', () => {

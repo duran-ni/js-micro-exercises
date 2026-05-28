@@ -1,4 +1,4 @@
-import { checkEnglishWord } from './modules/string-validator.js';
+import { checkEnglishWord } from './word-exist/string-validator.js';
 
 // Selección de los nodos del DOM por su identificador único
 const validatorInput = document.getElementById('validator-input');
